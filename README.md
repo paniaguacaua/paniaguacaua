@@ -16,10 +16,10 @@
 
 ## Olá, eu sou o Cauã 👋
 
-Estudante de **Ciência da Computação** no 7º semestre, apaixonado por transformar dados brutos em informações que fazem sentido. Atualmente focado em **Análise de Dados com Python**, buscando construir uma carreira sólida na área de dados.
+Formado em **Ciência da Computação**, apaixonado por transformar dados brutos em informações que fazem sentido. Atualmente focado em **Análise de Dados com Python**, buscando construir uma carreira sólida na área de dados.
 
-- 🎓 Cursando Ciência da Computação — 7º semestre
-- 📊 Estudando Análise de Dados com Python
+- 🎓 Ciência da Computação — UniCeub
+- 📊 Análise de Dados com Python
 - 📈 Interesse em Machine Learning e visualização de dados
 - 🚀 Sempre aprendendo algo novo
 
@@ -31,7 +31,7 @@ Estudante de **Ciência da Computação** no 7º semestre, apaixonado por transf
 
 | Projeto | Descrição | Status |
 |---|---|---|
-| [FinançasPro](https://finnpro-nu.vercel.app/) | Plataforma de gestão financeira pessoal com dashboard, controle de gastos, investimentos e relatórios | ✅ Concluído |
+| [Verdin](https://meuverdin.vercel.app/) | Plataforma de gestão financeira pessoal com dashboard, controle de gastos, investimentos e relatórios | ✅ Concluído |
 | [AlugApp](https://alugapp.vercel.app/) | Aplicação desenvolvida para a faculdade | 🚧 Em andamento |
 
 </div>
